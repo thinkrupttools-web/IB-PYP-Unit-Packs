@@ -1,0 +1,494 @@
+================================================================================
+    SECTION 9:  TEACHER GUIDE AND IMPLEMENTATION TIPS
+================================================================================
+
+
+OVERVIEW
+________
+
+This section contains everything you need to prepare for, launch, and
+sustain this unit confidently. It includes:
+
+    Part A  --  Materials Checklist
+    Part B  --  Inquiry Wall Setup
+    Part C  --  Science Journal Setup
+    Part D  --  Day-by-Day Pacing Guide
+    Part E  --  Scheduling Options
+    Part F  --  Implementation Tips
+    Part G  --  Standards Alignment
+    Part H  --  Frequently Asked Questions
+
+
+________________________________________________________________________________
+PART A:  MATERIALS CHECKLIST
+________________________________________________________________________________
+
+GATHER THESE ITEMS BEFORE THE UNIT STARTS
+
+Investigation Materials:
+    [ ] Pool noodles, cut lengthwise -- 1 per group of 3 students
+        (for marble ramp investigations)
+    [ ] Marbles -- 5 per group
+    [ ] Measuring tape or metre rulers -- 1 per group
+    [ ] Metal spoons -- 2 per group
+    [ ] Wooden spoons or chopsticks -- 2 per group
+    [ ] Plastic spoons -- 2 per group
+    [ ] Glass stirring rods -- 1 per group
+    [ ] Plastic cups -- 4+ per student pair (for string telephones)
+    [ ] String or twine: cotton, nylon/fishing line -- 3 metres per pair
+    [ ] Alligator clip wires -- 3-4 per group
+    [ ] AA batteries -- 1-2 per group
+    [ ] Small LED bulbs -- 1-2 per group
+    [ ] Paper clips (for circuit switches) -- 2 per group
+    [ ] Flashlights or torch -- 1 per pair
+    [ ] Temperature strip thermometers (not glass) -- 1 per group
+    [ ] Ice cubes + resealable Ziploc bags (for states of matter)
+    [ ] Warm water (use a thermos to maintain temperature) -- as needed
+    [ ] White vinegar and baking soda (for chemical change station)
+    [ ] Rubber bands, cardboard, tape, tin foil, plastic bottles, straws,
+        balloons (design challenge materials)
+
+Classroom Display Materials:
+    [ ] Large chart paper, A1 or A0 -- 12+ sheets for anchor charts
+    [ ] Thick coloured markers -- at least 4 colours per chart
+    [ ] Sticky notes in multiple colours -- 2+ packs
+    [ ] Index cards -- 50+ for the word wall
+    [ ] String or yarn -- 3 metres (for Connection Web activity, Week 7)
+    [ ] A dedicated Inquiry Wall space (pin board, section of wall with
+        mounting tape, or whiteboard area)
+
+Printing (print before each week):
+    [ ] Activity worksheets from Section 5 as needed per lesson
+    [ ] Assessment pages from Section 7 scheduled in your planner
+    [ ] Graphic organizers from Section 6 (laminate for reuse where possible)
+    [ ] Differentiated versions clearly labelled before distributing
+
+
+________________________________________________________________________________
+PART B:  INQUIRY WALL SETUP
+________________________________________________________________________________
+
+The Inquiry Wall is the physical heart of this unit. It should be dedicated,
+visible from every seat in the room, and updated throughout the unit.
+
+BEFORE DAY 1: Prepare the wall with these elements
+
+    1. Central idea card (large, prominent, displayed at eye height for
+       Grade 3 students)
+    2. Three rows below the central idea, each labelled with a Line of
+       Inquiry
+    3. Large blank spaces in each row for discoveries, evidence, and
+       questions to be added
+
+WHAT TO ADD EACH WEEK
+
+    Week 1:  Student "Notice/Wonder" sticky notes from the provocation
+             KWL+ chart
+             First student questions (genuine questions, not teacher-posed)
+
+    Week 2:  "We found out..." discovery cards about energy forms
+             Completed vocabulary cards
+             Results from the marble ramp (a student-made graph)
+
+    Week 3:  Energy transfer diagrams
+             "I used to think... Now I think..." statements about heat,
+             sound, and light
+
+    Week 4:  Physical vs chemical change examples (images + labels)
+             Student-made cause-and-effect chains
+
+    Week 5:  Energy source research summaries
+             Personal energy audit results
+             "Best energy for our city" recommendation cards
+
+    Week 6:  Design challenge photographs
+             Design sketches and revision notes
+             Peer feedback cards
+
+    Week 7:  Updated KWL+ additions
+             Central idea interpretation statements
+             Connection web photograph (displayed as a class achievement)
+
+    Week 8:  Summative task preview or excerpts
+             "Golden Ideas" from the final celebration
+
+RULE: Remove nothing from the Inquiry Wall until the end of the unit.
+The wall is a visible record of the entire learning journey.
+
+
+________________________________________________________________________________
+PART C:  SCIENCE JOURNAL SETUP
+________________________________________________________________________________
+
+Each student needs a dedicated Science Journal for this unit.
+
+FORMAT OPTIONS
+    -- A composition notebook
+    -- A bound blank booklet stapled by the teacher
+    -- A printed packet (using journal pages from Section 5)
+
+Set up these sections with labelled divider pages in Week 1:
+    1. My Inquiry Questions
+    2. My Energy Vocabulary (for 4-Square Vocabulary Builders)
+    3. Investigation Records
+    4. My Reflections
+    5. Ideas and Connections
+
+USAGE EXPECTATION
+Students write or draw in their journals every session. The journal is both
+a learning tool and a portfolio document. It shows growth over time and
+forms part of the evidence base for the ATL self-assessment in Week 7.
+
+
+________________________________________________________________________________
+PART D:  DAY-BY-DAY PACING GUIDE
+________________________________________________________________________________
+
+This guide follows a 5-session week at 45-60 minutes per session.
+
+WEEK 1
+
+    Monday     -- Provocation: Mystery Boxes (Lesson 1 first half)
+    Tuesday    -- KWL+ Chart + Vocabulary Pre-Assessment
+    Wednesday  -- Energy Gallery Walk
+    Thursday   -- Energy Hunt investigation / Science journal setup
+    Friday     -- Week 1 reflection + post "We wonder..." questions
+                  on Inquiry Wall
+
+WEEK 2
+
+    Monday     -- Anchor lesson: 7 Forms of Energy (Lesson 1 complete)
+    Tuesday    -- Energy Stations Investigation
+    Wednesday  -- Sorting Card Activity (Activity 2)
+    Thursday   -- Marble Ramp Investigation (Lesson 2)
+    Friday     -- Flipbook work + Formative Assessment 1 (vocabulary)
+
+WEEK 3
+
+    Monday     -- Heat Transfer Investigation (Lesson 3)
+    Tuesday    -- Sound Energy: String Telephone (Lesson 4)
+    Wednesday  -- Light and Shadows (Lesson 6)
+    Thursday   -- Conduction, Convection, Radiation anchor lesson
+    Friday     -- Energy Transfer Diagram (Activity 34) + journal reflection
+
+WEEK 4
+
+    Monday     -- Physical vs Chemical Changes provocation (Lesson 10)
+    Tuesday    -- States of Matter: particle drama + ice investigation
+                  (Lesson 5)
+    Wednesday  -- Cause-and-Effect chain activity (Activity 8)
+    Thursday   -- Concept mapping
+    Friday     -- Formative Assessment 4 (physical/chemical change quiz)
+
+WEEK 5
+
+    Monday     -- Introduction to renewable and non-renewable (Lesson 8)
+    Tuesday    -- Research Stations
+    Wednesday  -- Personal Energy Audit (Activity 7)
+    Thursday   -- Energy Debate (Lesson 12)
+    Friday     -- Sustainable School Energy Plan infographic + FA 5
+                  (discussion observation)
+
+WEEK 6
+
+    Monday     -- Design challenge introduction (Lesson 11)
+    Tuesday    -- Build and prototype
+    Wednesday  -- Test, revise, retest
+    Thursday   -- Peer feedback gallery walk
+    Friday     -- Design reflection + Formative Assessment 6
+
+WEEK 7
+
+    Monday     -- Revisit KWL+ + "I used to think... Now I think..."
+    Tuesday    -- Water Cycle lesson (Lesson 13)
+    Wednesday  -- Connection Web activity
+    Thursday   -- Socratic Seminar (Lesson 14)
+    Friday     -- ATL Self-Assessment + unit vocabulary review
+
+WEEK 8
+
+    Monday     -- Summative task introduction + format choice
+    Tuesday    -- Summative task work time
+    Wednesday  -- Summative task work time + teacher conferences
+    Thursday   -- Presentations and sharing (Lesson 15)
+    Friday     -- Unit celebration + Letter to Future Self (Activity 40)
+
+
+________________________________________________________________________________
+PART E:  SCHEDULING OPTIONS
+________________________________________________________________________________
+
+IF YOU HAVE 5 HOURS PER WEEK (RECOMMENDED)
+    3 x 60-minute sessions + 2 x 30-minute sessions (vocabulary,
+    journaling, activity completion). Follow the 8-week plan as described.
+
+IF YOU HAVE 3-4 HOURS PER WEEK
+    Combine some investigation sessions.
+    Plan for one major activity per day rather than two.
+    Extend to 9-10 weeks if needed.
+    Mark lower-priority activities in your plan as optional for your context.
+
+IF YOU HAVE 6 OR MORE HOURS PER WEEK
+    Add deeper extension activities from Sections 5 and 6.
+    Allow more time for design iteration and revision in Week 6.
+    Add a second student-designed mini-inquiry in Week 5 or 6.
+    Invite a guest speaker: an engineer, a scientist, or an energy company
+    representative.
+
+
+________________________________________________________________________________
+PART F:  IMPLEMENTATION TIPS
+________________________________________________________________________________
+
+TIP 1: TRUST THE INQUIRY PROCESS
+
+The hardest part of teaching this unit is resisting the urge to give students
+the right answer before they have had a chance to discover it themselves.
+
+When students ask "Is that right?", try:
+    "What does your evidence say?"
+    "How could we test that?"
+    "What do other people in your group think?"
+
+The discomfort of being in uncertainty is exactly where deep learning happens.
+Your job is to make that uncertainty feel safe, not to remove it.
+
+
+TIP 2: USE THE CENTRAL IDEA AS A COMPASS
+
+Return to the central idea every single day. Post it, read it aloud, and ask:
+"How does what we just did today connect to this idea?"
+
+By Week 3, students should be able to say the central idea from memory and
+explain what it means in their own words. If they cannot, spend more time on
+the central idea connection at the end of each lesson.
+
+
+TIP 3: BUILD VOCABULARY DELIBERATELY
+
+Introduce each vocabulary word BEFORE it is needed -- never for the first
+time at the moment you need students to use it. Use the 4-Square Vocabulary
+Builder (Activity 26 in Section 5) as a standard tool when introducing
+new terms.
+
+Add each new word to the word wall when it is introduced, not all at once
+at the start of the unit.
+
+
+TIP 4: PHOTOGRAPHS ARE ASSESSMENT EVIDENCE
+
+Take photographs of student work throughout the unit:
+    -- Group investigations in progress
+    -- Design prototypes at each stage
+    -- The Connection Web (Week 7)
+    -- Anchor charts being co-constructed
+    -- Discussion and debate moments
+
+These photographs are powerful evidence for student portfolios, parent
+communication, and your own professional reflection and documentation.
+
+
+TIP 5: THE ENERGY DEBATE IS TRANSFORMATIVE
+
+The Week 5 Energy Debate (Lesson 12) requires preparation but produces
+some of the most powerful learning moments in the whole unit.
+
+Students who must argue for a position they do not personally hold often
+genuinely revise their views through the process of constructing an argument.
+Assign positions randomly -- do not let students choose their own side.
+
+Debrief carefully: "Did anyone's thinking change? What changed it?"
+
+
+TIP 6: USE ALL THREE LEVELS OF DIFFERENTIATION
+
+Every lesson and every week has explicit support and extension strategies.
+Before each week begins:
+
+    1. Identify which students need support materials.
+    2. Pre-print differentiated versions of worksheets and recording sheets.
+    3. Plan strategic groupings for each investigation.
+    4. Prepare 2-3 extension challenge cards to keep advanced students
+       engaged without waiting for others.
+
+
+TIP 7: CONNECT TO THE REAL WORLD CONSISTENTLY
+
+Energy is in the news constantly. Take 2 minutes at the start of Week 5
+to share a current news story about renewable energy, an energy innovation,
+or a climate event. This makes the unit feel urgent and relevant, not
+purely academic.
+
+You can also invite students to bring in examples from home: packaging with
+energy information, home electricity bills (with identifying details removed),
+photos of renewable energy infrastructure they have seen.
+
+
+________________________________________________________________________________
+PART G:  STANDARDS ALIGNMENT
+________________________________________________________________________________
+
+IB PYP PROGRAMME OF INQUIRY
+
+This unit sits within How the World Works for Grade 3 and addresses the theme:
+"An inquiry into the natural world and its laws; the interaction between the
+natural world and human societies; how humans use their understanding of
+scientific principles; the impact of scientific and technological advances
+on society and on the environment."
+
+The central idea, lines of inquiry, key concepts, ATL skills, and learner
+profile connections are all specified in Section 2 and can be copied directly
+into your school's unit planner template.
+
+
+NEXT GENERATION SCIENCE STANDARDS (NGSS)
+
+    3-PS2-1
+    Plan and conduct investigations of the effects of balanced and
+    unbalanced forces on the motion of an object.
+    Unit connection: Marble ramp investigation; forces and kinetic energy.
+
+    3-PS2-2
+    Make observations and/or measurements to produce data to serve as the
+    basis for evidence for an explanation.
+    Unit connection: All data-collection investigations.
+
+    3-5-ETS1-1
+    Define a simple design problem that can be solved through the development
+    of an object, tool, process, or system.
+    Unit connection: Design challenge, Week 6.
+
+    3-5-ETS1-2
+    Generate and compare multiple possible solutions to a problem based on
+    how well each meets the criteria and constraints of the problem.
+    Unit connection: Prototype, test, and revise cycle.
+
+    4-PS3-1
+    Use evidence to construct an explanation relating the speed of an object
+    to the energy of that object.
+    Unit connection: Marble ramp; kinetic energy investigations.
+
+    4-PS3-2
+    Make observations to provide evidence that energy can be transferred
+    from place to place by sound, light, heat, and electric currents.
+    Unit connection: Heat, sound, and light transfer investigations.
+
+    4-PS3-4
+    Apply scientific ideas to design, test, and refine a device that converts
+    energy from one form to another.
+    Unit connection: Design challenge, Week 6.
+
+    5-PS1-2
+    Measure and graph quantities to provide evidence that regardless of the
+    type of change that occurs when heating, cooling, or mixing substances,
+    the total weight of matter is conserved.
+    Unit connection: States of matter; physical change investigations.
+
+
+COMMON CORE STATE STANDARDS (ELA)
+
+    CCSS.ELA-LITERACY.RI.3.1
+    Ask and answer questions to demonstrate understanding of a text.
+    Connection: Reading response activities; annotated nonfiction texts.
+
+    CCSS.ELA-LITERACY.RI.3.3
+    Describe the relationship between a series of historical events,
+    scientific ideas or concepts, or steps in technical procedures in a
+    text, using language that pertains to time, sequence, and cause/effect.
+    Connection: Cause-and-effect chains; energy transfer writing.
+
+    CCSS.ELA-LITERACY.W.3.2
+    Write informative and explanatory texts to examine a topic and convey
+    ideas and information clearly.
+    Connection: Scientific explanations; advisory report; Expert Report.
+
+    CCSS.ELA-LITERACY.W.3.1
+    Write opinion pieces on topics or texts, supporting a point of view
+    with reasons.
+    Connection: Energy debate; persuasive poster; advisory report.
+
+    CCSS.ELA-LITERACY.SL.3.1
+    Engage effectively in a range of collaborative discussions with diverse
+    partners on Grade 3 topics and texts.
+    Connection: Socratic seminar; group discussions; debate.
+
+    CCSS.ELA-LITERACY.SL.3.4
+    Report on a topic or text, tell a story, or recount an experience with
+    appropriate facts and relevant, descriptive details.
+    Connection: Summative presentations; peer teaching.
+
+
+________________________________________________________________________________
+PART H:  FREQUENTLY ASKED QUESTIONS
+________________________________________________________________________________
+
+Q: Do I need a science lab to run this unit?
+
+A: No. All investigations are designed for a regular classroom. The materials
+needed are inexpensive and widely available. The most complex setup is the
+marble ramp, which uses a pool noodle cut lengthwise (available at most toy
+or discount shops for very little cost) and a ruler.
+
+
+Q: What if I run out of time and cannot complete all 8 weeks?
+
+A: Weeks 1-4 establish the conceptual foundation. Weeks 5-7 build depth.
+Week 8 is assessment. If time is short:
+    -- Keep Weeks 1, 4, and 8 intact.
+    -- Compress Weeks 5-6 by choosing the 2-3 most impactful activities
+       from each.
+    -- Always preserve the summative assessment in Week 8.
+
+
+Q: How do I handle the debate if students are uncomfortable arguing a
+position they do not hold?
+
+A: Pre-teach the concept of arguing a side to understand it better. Frame it
+as a professional skill: "Scientists, lawyers, and politicians all practise
+arguing both sides of an issue to deepen their understanding."
+
+Emphasise clearly: "We are arguing a position today to think deeply. What you
+argue in the debate may not be what you personally believe."
+
+
+Q: Can I adapt this unit for Grade 2 or Grade 4?
+
+A: Yes. For Grade 2: Focus on Lines of Inquiry 1 and 2 only, simplify the
+scientific vocabulary, use more visual and hands-on activities, and reduce
+writing demands. For Grade 4: Add more complex energy conversion concepts,
+deepen the engineering design challenge, and introduce variables and controls
+more rigorously. The central idea and framework remain valid at both levels.
+
+
+Q: What if a student already knows a lot about energy?
+
+A: Identify these students using the pre-assessment on Day 1. Then:
+    -- Deploy them as "expert partners" in investigations.
+    -- Assign the open inquiry scaffold (Level 3 in Section 6).
+    -- Challenge them with extension tasks from the weekly differentiation.
+    -- Give them an independent mini-research project in Week 5.
+    -- Invite them to peer-teach a concept they feel confident about.
+
+
+Q: Can parents contribute to this unit?
+
+A: Absolutely. Energy is a topic most families engage with every day. Consider:
+    -- Sending the Personal Energy Audit (Activity 7) home as a family task.
+    -- Inviting parents who work in engineering, energy, or science to speak.
+    -- Sharing the weekly central idea question in your class newsletter
+       so families can continue the conversation at home.
+
+
+Q: How do I manage the Inquiry Wall as it grows?
+
+A: Divide the wall into clear sections before Week 1 (one per Line of Inquiry).
+Use different sticky note colours per week so growth is visible. If space is
+limited, use a second wall or a large folding display board.
+
+The wall does not need to be perfectly neat. The messiness of a growing
+inquiry wall is a feature, not a problem -- it shows authentic thinking.
+
+
+================================================================================
+    END OF SECTION 9
+================================================================================

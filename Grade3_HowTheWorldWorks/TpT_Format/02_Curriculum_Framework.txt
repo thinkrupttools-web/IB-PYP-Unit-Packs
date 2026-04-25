@@ -1,0 +1,364 @@
+================================================================================
+    SECTION 2:  IB PYP CURRICULUM FRAMEWORK
+================================================================================
+
+
+UNIT IDENTITY
+_____________
+
+    Grade Level:              Grade 3 (Ages 7-9)
+    Transdisciplinary Theme:  How the World Works
+    Unit Title:               Forces at Play: How Energy and Matter
+                              Shape Our World
+    Suggested Duration:       6-8 Weeks
+
+
+--------------------------------------------------------------------------------
+CENTRAL IDEA
+--------------------------------------------------------------------------------
+
+    "Energy moves through matter in different forms, causing changes that
+     shape the natural and designed world."
+
+
+WHY THIS CENTRAL IDEA WORKS
+
+This central idea is conceptual and transferable, not topic-based. It does
+not say "we are studying electricity" or "we are learning about states of
+matter." Instead it names the deep idea that students take with them into
+new contexts long after the unit is over.
+
+    - It focuses on transferable ideas: energy, matter, and change.
+    - Students can apply it to weather systems, simple machines, cooking,
+      musical instruments, and much more.
+    - It naturally invites investigation and experimentation.
+    - Every real-world phenomenon touched in this unit connects back to it.
+
+
+--------------------------------------------------------------------------------
+LINES OF INQUIRY
+--------------------------------------------------------------------------------
+
+LINE OF INQUIRY 1 -- Form
+
+    "The different forms energy takes and how matter carries it"
+
+    Students explore what energy actually looks like -- light, heat, sound,
+    kinetic, potential, electrical, chemical -- and how these forms exist
+    within and travel through matter. They investigate materials and classify
+    them by their energy-conducting properties.
+
+
+LINE OF INQUIRY 2 -- Causation
+
+    "How the transfer of energy causes observable changes in matter
+     and living systems"
+
+    Students investigate cause-and-effect relationships: what happens when
+    heat is added to water, when sound waves travel through solids and
+    liquids, when a force is applied to an object. They build understanding
+    that nothing changes without an energy input.
+
+
+LINE OF INQUIRY 3 -- Responsibility
+
+    "How humans harness, use, and manage energy responsibly
+     in the designed world"
+
+    Students examine human-made systems (electrical grids, solar panels,
+    engines, cooking appliances) and investigate: How do we get energy?
+    What happens when we overuse it? How can our individual and collective
+    choices make a difference?
+
+
+--------------------------------------------------------------------------------
+KEY CONCEPTS
+--------------------------------------------------------------------------------
+
+    FORM
+    Energy exists in multiple forms. Matter has properties that determine
+    how energy moves through it.
+
+    CAUSATION
+    Energy transfer is the cause behind observable change in the
+    physical world.
+
+    CHANGE
+    Matter undergoes physical and chemical changes when energy is
+    transferred to or from it.
+
+    CONNECTION
+    Energy systems are interconnected. Natural and designed systems
+    depend on energy flow.
+
+    RESPONSIBILITY
+    Humans have a responsibility to understand and manage energy use
+    in sustainable ways.
+
+
+--------------------------------------------------------------------------------
+RELATED CONCEPTS
+--------------------------------------------------------------------------------
+
+These discipline-specific concepts are introduced and developed throughout
+the unit:
+
+    Energy transfer     -- movement of energy from one object or system
+                           to another
+
+    States of matter    -- solid, liquid, gas; energy drives transitions
+                           between states
+
+    Force and motion    -- the push/pull relationship and its link to
+                           kinetic energy
+
+    Systems             -- how energy flows through natural and
+                           designed systems
+
+    Conservation        -- energy cannot be created or destroyed,
+                           only transformed
+
+    Sustainability      -- using energy in ways that preserve resources
+                           for future generations
+
+    Transformation      -- physical and chemical changes resulting from
+                           energy input
+
+
+--------------------------------------------------------------------------------
+ATL SKILLS
+--------------------------------------------------------------------------------
+
+THINKING SKILLS
+    - Critical thinking: analyse cause-and-effect in energy experiments;
+      evaluate evidence from investigations
+    - Creative thinking: design an energy-efficient solution to a
+      real-world problem
+    - Transfer: connect the concept of energy transfer to new phenomena
+      (cooking, weather, music)
+
+RESEARCH SKILLS
+    - Information literacy: identify reliable sources about energy and matter
+    - Media literacy: evaluate diagrams, videos, and online sources
+      for accuracy and bias
+    - Data collection: record observations using tables, drawings, and graphs
+
+COMMUNICATION SKILLS
+    - Written communication: explain scientific processes using
+      appropriate vocabulary
+    - Oral and visual presentation: present findings from inquiry
+      investigations to peers
+    - Listening: actively engage with peer explanations during
+      science discussions
+
+SOCIAL SKILLS
+    - Collaboration: work in lab groups; negotiate roles and responsibilities
+    - Respecting others: honour different hypotheses and perspectives
+      during inquiry
+    - Conflict resolution: manage disagreements during group design challenges
+
+SELF-MANAGEMENT SKILLS
+    - Organisation: manage materials during experiments; record data
+      systematically
+    - Reflection: use exit tickets and learning journals to assess
+      own understanding
+    - Time management: pace work through multi-step inquiry investigations
+
+
+--------------------------------------------------------------------------------
+LEARNER PROFILE CONNECTIONS
+--------------------------------------------------------------------------------
+
+INQUIRERS
+    Students drive their own investigations by forming hypotheses and
+    asking follow-up questions they genuinely want answered.
+
+THINKERS
+    Students analyse experimental data, draw conclusions, and look for
+    patterns across energy forms and phenomena.
+
+COMMUNICATORS
+    Students share findings using scientific vocabulary, diagrams,
+    presentations, and written scientific explanations.
+
+KNOWLEDGEABLE
+    Students build deep understanding of physical science concepts
+    with broad application across disciplines.
+
+RISK-TAKERS
+    Students hypothesise before testing, accepting that being wrong
+    is a normal and valuable part of the inquiry process.
+
+BALANCED
+    Students consider how energy choices affect people, animals,
+    and the environment alongside their own needs.
+
+CARING
+    Students reflect on responsible energy use and its impact
+    on communities locally and globally.
+
+REFLECTIVE
+    Students use regular reflection routines to assess their growing
+    understanding and identify their next learning steps.
+
+
+--------------------------------------------------------------------------------
+APPROACHES TO TEACHING
+--------------------------------------------------------------------------------
+
+    Inquiry-based learning
+    All major learning experiences begin with a question or provocation,
+    not a lecture. Students investigate before conclusions are drawn.
+
+    Experiential learning
+    Students physically investigate with materials -- heat, light, sound,
+    and motion experiments. Understanding is built through doing.
+
+    Collaborative learning
+    Regular partner and group investigations build communication and
+    social skills alongside scientific understanding.
+
+    Differentiated instruction
+    Multiple entry points, tiered tasks, and choice boards address
+    diverse learners within every lesson and every week.
+
+    Metacognitive reflection
+    Regular journaling, exit tickets, and thinking routines build
+    students' awareness of their own learning process.
+
+    Concept-based teaching
+    Lessons connect back to the central idea and key concepts.
+    Facts are always in service of deeper understanding.
+
+    Real-world contexts
+    All inquiry connects to authentic contexts: home energy use,
+    weather, cooking, design challenges, and global sustainability.
+
+
+--------------------------------------------------------------------------------
+THREE ENGAGING PROVOCATIONS
+--------------------------------------------------------------------------------
+
+PROVOCATION 1: The Mystery Box of Energy
+
+Setup:
+Prepare 6 sealed boxes, each containing a different energy demonstration:
+
+    Box A  --  Small battery-operated fan (electrical to kinetic energy)
+    Box B  --  Hand warmer (chemical to heat energy)
+    Box C  --  Wind-up music box (elastic/potential to sound energy)
+    Box D  --  Glow stick (chemical to light energy)
+    Box E  --  Small solar panel connected to an LED
+               (light to electrical to light energy)
+    Box F  --  A rubber ball (elastic potential energy)
+
+Experience:
+Students open each box, observe what happens, and record in their science
+journals: "What do I notice? What do I wonder?" A class sharing session
+surfaces initial ideas and questions. Teacher asks: "What do all of these
+boxes have in common?"
+
+Why It Works:
+Students encounter energy in multiple forms before they have vocabulary
+for it. This triggers genuine curiosity and surfaces the personal hypotheses
+that drive meaningful inquiry. The teacher does not explain -- students
+investigate.
+
+
+PROVOCATION 2: The Before and After Challenge
+
+Setup:
+Display 6 pairs of images showing a before and after state:
+
+    Pair 1  --  Ice / Water / Steam
+    Pair 2  --  Raw egg / Cooked egg
+    Pair 3  --  Wood / Ash after burning
+    Pair 4  --  Still water / Waves after wind
+    Pair 5  --  Dark room / Lit room after switch is flipped
+    Pair 6  --  Silent guitar string / Vibrating string after strumming
+
+Experience:
+In small groups, students discuss: "What happened between the first picture
+and the second?" and "What caused the change?" Groups share in a gallery
+walk format.
+
+Why It Works:
+Immediately activates the concepts of causation and change. Students
+recognise that something invisible caused visible changes -- and that
+"something" is the concept this whole unit is built on.
+
+
+PROVOCATION 3: The Energy Detective Walk
+
+Setup:
+Students walk around the school and surroundings with an Energy Detective
+Sheet (a two-column organiser: What I see / What energy is at work).
+Planned stops include:
+
+    The kitchen         -- heat energy
+    The gymnasium       -- kinetic energy
+    The server room     -- electrical energy (audible hum)
+    The playground      -- potential and kinetic energy
+    A sunny window      -- radiant/light energy
+    The music room      -- sound energy
+
+Experience:
+Students return and build a class "Energy Map" on large chart paper,
+labelling where different forms of energy are found throughout the school.
+
+Why It Works:
+Grounds abstract concepts in the familiar real environment. Students
+realise that energy is not just a science class topic -- it is everywhere,
+in every moment of their day.
+
+
+--------------------------------------------------------------------------------
+INQUIRY QUESTIONS
+--------------------------------------------------------------------------------
+
+FACTUAL QUESTIONS  (What is...? / How does...?)
+
+    1.  What are the different forms of energy?
+
+    2.  How does heat energy move from one object to another?
+
+    3.  What happens to matter when energy is added or removed?
+
+    4.  How do humans produce and store electrical energy?
+
+    5.  What are the properties of materials that make some better
+        conductors of energy than others?
+
+
+CONCEPTUAL QUESTIONS  (Why...? / How does this connect...?)
+
+    1.  Why do all changes in the natural world require an energy input?
+
+    2.  How does understanding energy transfer help us explain patterns
+        in nature, like weather or seasons?
+
+    3.  Why is it important that energy can change form, rather than
+        simply disappearing?
+
+    4.  How are the energy systems in our bodies connected to the energy
+        systems in our environment?
+
+    5.  How does the design of tools and machines reflect our understanding
+        of how energy works?
+
+
+DEBATABLE QUESTIONS  (Should...? / Is it...? / To what extent...?)
+
+    1.  Should all homes be required to use renewable energy sources?
+        Justify your position with evidence.
+
+    2.  Is it possible for humans to meet all their energy needs without
+        causing harm to the environment?
+
+    3.  To what extent are individuals (rather than governments or companies)
+        responsible for managing energy use wisely?
+
+
+================================================================================
+    END OF SECTION 2
+================================================================================
