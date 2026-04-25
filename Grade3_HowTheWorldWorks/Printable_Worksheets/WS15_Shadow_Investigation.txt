@@ -1,0 +1,160 @@
+================================================================================
+                      FORCES AT PLAY: HOW ENERGY AND MATTER SHAPE OUR WORLD
+                              IB PYP Unit Pack  |  Grade 3
+================================================================================
+
+WORKSHEET 15:  THE SHADOW INVESTIGATION
+                 Light Energy and Straight Lines
+________________________________________________________________________________
+
+Name: ________________________________    Date: _______________    Class: ______
+
+Partner Name: _________________________________________________________________
+
+
+LEARNING GOAL
+I can investigate how shadows form and change when the light source
+position changes, and explain my findings using the properties of light.
+
+
+BACKGROUND KNOWLEDGE
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  LIGHT travels in STRAIGHT LINES. It cannot bend around objects.
+
+  A SHADOW forms when an OPAQUE object blocks light from reaching a surface.
+  The shadow is the dark area where light cannot reach.
+
+  THREE TYPES OF MATERIALS:
+    TRANSPARENT  =  lets ALL light through (e.g., clear glass, plastic wrap)
+    TRANSLUCENT  =  lets SOME light through (e.g., tissue paper, frosted glass)
+    OPAQUE       =  lets NO light through (e.g., cardboard, your hand, a book)
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+________________________________________________________________________________
+
+PART A -- MATERIALS CLASSIFICATION
+
+Test 6 materials with a flashlight. Circle your classification for each one.
+
++----+----------------------+-------------------------------+--------------------+
+| #  |  MATERIAL            |  CLASSIFICATION               |  EVIDENCE          |
+|    |                      |  (circle)                     |  (what I saw)      |
++----+----------------------+-------------------------------+--------------------+
+| 1  |  Clear plastic bag   |  transparent/translucent/opaque |                  |
++----+----------------------+-------------------------------+--------------------+
+| 2  |  Tissue paper        |  transparent/translucent/opaque |                  |
++----+----------------------+-------------------------------+--------------------+
+| 3  |  Sheet of cardboard  |  transparent/translucent/opaque |                  |
++----+----------------------+-------------------------------+--------------------+
+| 4  |  Wax paper           |  transparent/translucent/opaque |                  |
++----+----------------------+-------------------------------+--------------------+
+| 5  |  Aluminium foil      |  transparent/translucent/opaque |                  |
++----+----------------------+-------------------------------+--------------------+
+| 6  |  Your hand           |  transparent/translucent/opaque |                  |
++----+----------------------+-------------------------------+--------------------+
+
+Which type of material creates a SHADOW? _______________________________________
+
+
+________________________________________________________________________________
+
+PART B -- SHADOW INVESTIGATION
+
+QUESTION: How does the position of the flashlight affect the shadow's size?
+
+SETUP: Place one opaque object (e.g., a small cup) on a flat surface.
+       Shine a flashlight from different positions. Trace or measure the shadow.
+
+What I will CHANGE: The position of the flashlight
+What I will KEEP THE SAME: The __________________ and the __________________
+
+
++------------------+--------------+-----------+----------------------------------+
+|  FLASHLIGHT      |  PREDICTED   |  ACTUAL   |  MY SHADOW SKETCH                |
+|  POSITION        |  SHADOW SIZE |  SHADOW   |  (draw the outline of the        |
+|                  |  (S/M/L)     |  SIZE (cm)|   shadow in the box)             |
++------------------+--------------+-----------+----------------------------------+
+|                  |              |           |                                  |
+|  Close to the    |              |           |  +----------------------------+  |
+|  object, low     |              |           |  |                            |  |
+|  angle           |              |           |  |                            |  |
+|                  |              |           |  +----------------------------+  |
++------------------+--------------+-----------+----------------------------------+
+|                  |              |           |                                  |
+|  Far from the    |              |           |  +----------------------------+  |
+|  object, high    |              |           |  |                            |  |
+|  angle           |              |           |  |                            |  |
+|                  |              |           |  +----------------------------+  |
++------------------+--------------+-----------+----------------------------------+
+|                  |              |           |                                  |
+|  To the side     |              |           |  +----------------------------+  |
+|  of the object   |              |           |  |                            |  |
+|                  |              |           |  |                            |  |
+|                  |              |           |  +----------------------------+  |
++------------------+--------------+-----------+----------------------------------+
+
+
+________________________________________________________________________________
+
+PART C -- LIGHT RAY DIAGRAM
+
+Draw a diagram showing how a shadow forms. Include:
+  - The flashlight (label it)
+  - Light rays as straight arrows (at least 3)
+  - The opaque object in the middle
+  - The shadow on the wall/surface
+
++--------------------------------------------------------------------+
+|                                                                    |
+|   FLASHLIGHT                                              WALL     |
+|                                                                    |
+|                                                                    |
+|                                                                    |
+|                                                                    |
+|                                                                    |
+|                                                                    |
++--------------------------------------------------------------------+
+
+Label:  (1) The light rays   (2) The opaque object   (3) The shadow
+
+
+________________________________________________________________________________
+
+PART D -- EXPLANATION
+
+Answer these questions using your observations.
+
+1.  When the flashlight moved CLOSER to the object, the shadow became:
+    LARGER  /  SMALLER  /  THE SAME  (circle)
+
+    This happened because the light rays ________________________________________
+    _______________________________________________________________________________
+
+2.  When the flashlight moved to the SIDE, the shadow changed shape because:
+    _______________________________________________________________________________
+    _______________________________________________________________________________
+
+3.  Complete this scientific explanation:
+
+    "A shadow forms when __________________ cannot pass through a
+    __________________ object. Light travels in ____________________ lines,
+    so it cannot bend around the object. The dark area where light
+    __________________ is called a shadow."
+
+
+________________________________________________________________________________
+
+PART E -- REAL-WORLD CONNECTION
+
+How do architects (building designers) use the idea that light travels in
+straight lines? Give ONE example of a building feature that uses shadows
+in a useful or beautiful way.
+
+_______________________________________________________________________________
+_______________________________________________________________________________
+
+
+================================================================================
+            Grade 3  |  How the World Works  |  Forces at Play
+================================================================================

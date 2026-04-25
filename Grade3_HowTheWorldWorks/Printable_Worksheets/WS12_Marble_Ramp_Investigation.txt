@@ -1,0 +1,152 @@
+================================================================================
+                      FORCES AT PLAY: HOW ENERGY AND MATTER SHAPE OUR WORLD
+                              IB PYP Unit Pack  |  Grade 3
+================================================================================
+
+WORKSHEET 12:  THE MARBLE RAMP INVESTIGATION
+                Potential and Kinetic Energy
+________________________________________________________________________________
+
+Name: ________________________________    Date: _______________    Class: ______
+
+Group Members: ________________________________________________________________
+
+
+LEARNING GOAL
+I can conduct a fair test to investigate how ramp height affects the
+kinetic energy of a marble, and use my results to explain potential
+and kinetic energy.
+
+
+BACKGROUND KNOWLEDGE
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  POTENTIAL ENERGY = stored energy. A marble at the TOP of a ramp has
+                     potential energy because of its position (height).
+                     The HIGHER the ramp, the MORE potential energy.
+
+  KINETIC ENERGY   = energy of movement. A marble ROLLING has kinetic energy.
+                     When a marble rolls off a ramp, its potential energy
+                     BECOMES kinetic energy.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+________________________________________________________________________________
+
+STEP 1 -- MY PREDICTION
+
+Before you start, predict what will happen.
+
+  I predict that as the ramp gets HIGHER, the marble will travel:
+
+    FARTHER  /  THE SAME DISTANCE  /  SHORTER  (circle one)
+
+  I predict this because _______________________________________________________
+  _______________________________________________________________________________
+
+
+________________________________________________________________________________
+
+STEP 2 -- THE FAIR TEST
+
+What will you CHANGE?  (Independent variable)
+  I will change: _______________________________________________________________
+
+What will you KEEP THE SAME?  (Controlled variables -- list at least 3)
+  1. __________________________________
+  2. __________________________________
+  3. __________________________________
+
+What will you MEASURE?  (Dependent variable)
+  I will measure: ______________________________________________________________
+
+
+________________________________________________________________________________
+
+STEP 3 -- RESULTS TABLE
+
+Test each ramp height THREE TIMES. Record all results and calculate the average.
+
+  HOW TO CALCULATE AVERAGE:  Add the 3 distances together, then divide by 3.
+
++-------------+-------------+-------------+-------------+------------------+
+| RAMP HEIGHT |  TRIAL 1    |  TRIAL 2    |  TRIAL 3    |  AVERAGE         |
+|    (cm)     |  Distance   |  Distance   |  Distance   |  Distance (cm)   |
+|             |    (cm)     |    (cm)     |    (cm)     |                  |
++-------------+-------------+-------------+-------------+------------------+
+|     5 cm    |             |             |             |                  |
++-------------+-------------+-------------+-------------+------------------+
+|    10 cm    |             |             |             |                  |
++-------------+-------------+-------------+-------------+------------------+
+|    15 cm    |             |             |             |                  |
++-------------+-------------+-------------+-------------+------------------+
+|    20 cm    |             |             |             |                  |
++-------------+-------------+-------------+-------------+------------------+
+|    25 cm    |             |             |             |                  |
++-------------+-------------+-------------+-------------+------------------+
+
+
+________________________________________________________________________________
+
+STEP 4 -- BAR GRAPH
+
+Use your AVERAGE distances to create a bar graph. Shade in the bars.
+
+  Distance
+  (cm)
+    |
+ 50 |                                               |     |
+    |                                               |     |
+ 40 |                                     |     |   |     |
+    |                                     |     |   |     |
+ 30 |                           |     |   |     |   |     |
+    |                           |     |   |     |   |     |
+ 20 |                 |     |   |     |   |     |   |     |
+    |                 |     |   |     |   |     |   |     |
+ 10 |     |     |     |     |   |     |   |     |   |     |
+    |     |     |     |     |   |     |   |     |   |     |
+  0 +-----+-----+-----+-----+---+-----+---+-----+---+-----+
+              5 cm      10 cm      15 cm      20 cm      25 cm
+                              Ramp Height (cm)
+
+  NOTE: Shade your actual results -- the bars above are just guides.
+
+
+  Graph title: ________________________________________________________________
+
+
+________________________________________________________________________________
+
+STEP 5 -- ANALYSIS
+
+1.  Describe the PATTERN in your results.
+
+    As the ramp got higher, the marble travelled ________________________________
+    _______________________________________________________________________________
+
+2.  Was there a big difference between the 5 cm ramp and the 25 cm ramp?
+
+    The difference in distance was ____________ cm.
+    This is a  BIG  /  SMALL  difference. (circle one)
+
+
+________________________________________________________________________________
+
+STEP 6 -- CONCLUSION
+
+Complete this conclusion using your investigation results.
+
+  My investigation showed that the higher the ramp, the ________________________
+  the marble travelled. This happened because at the top of a higher ramp,
+  the marble had more _________________________ energy. When the marble was
+  released, this changed into _________________________ energy. The marble with
+  MORE kinetic energy travelled ________________________________________________.
+
+  My prediction WAS / WAS NOT supported. (circle one)
+
+  Next time, I would change ___________________________________________________
+  because _____________________________________________________________________
+
+
+================================================================================
+            Grade 3  |  How the World Works  |  Forces at Play
+================================================================================

@@ -1,0 +1,164 @@
+================================================================================
+                      FORCES AT PLAY: HOW ENERGY AND MATTER SHAPE OUR WORLD
+                              IB PYP Unit Pack  |  Grade 3
+================================================================================
+
+WORKSHEET 14:  HEAT TRANSFER INVESTIGATION
+                 Which Material Conducts Heat Fastest?
+________________________________________________________________________________
+
+Name: ________________________________    Date: _______________    Class: ______
+
+Group Members: ________________________________________________________________
+
+
+LEARNING GOAL
+I can investigate heat conduction, compare materials as conductors and
+insulators, and explain my findings using scientific vocabulary.
+
+
+BACKGROUND KNOWLEDGE
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  CONDUCTION = heat transfer through a SOLID material, particle by particle.
+               Each particle passes energy to the next particle.
+
+  A CONDUCTOR is a material that lets heat travel through it quickly.
+  An INSULATOR is a material that slows heat down.
+
+  Heat ALWAYS moves from HOT to COLD -- never the other way around.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+________________________________________________________________________________
+
+STEP 1 -- MAKE YOUR PREDICTIONS
+
+Before you test, rank the 4 materials from 1 (conducts heat fastest) to
+4 (conducts heat slowest).
+
+    +----+-----------------------+--------------------+
+    |    | MATERIAL              |  MY PREDICTED RANK |
+    +----+-----------------------+--------------------+
+    |  1 | Metal spoon           |                    |
+    +----+-----------------------+--------------------+
+    |  2 | Plastic spoon         |                    |
+    +----+-----------------------+--------------------+
+    |  3 | Wooden chopstick      |                    |
+    +----+-----------------------+--------------------+
+    |  4 | Glass stirrer         |                    |
+    +----+-----------------------+--------------------+
+
+I think the metal spoon will conduct heat fastest because:
+_______________________________________________________________________________
+
+
+________________________________________________________________________________
+
+STEP 2 -- WARMTH RATING SCALE
+
+Touch the top of each material every 30 seconds. Rate the warmth you feel:
+
+    1 = cold (no change)
+    2 = slightly warm
+    3 = noticeably warm
+    4 = quite warm
+    5 = very warm
+
+
+________________________________________________________________________________
+
+STEP 3 -- RESULTS TABLE
+
+Place all 4 materials in warm water at the same time. Rate each one
+at the times shown.
+
++---------------+--------------+-------------+------------------+--------------+
+|    TIME       |  METAL SPOON |  PLASTIC    |  WOODEN          |  GLASS       |
+|               |  Rating 1-5  |  SPOON      |  CHOPSTICK       |  STIRRER     |
+|               |              |  Rating 1-5 |  Rating 1-5      |  Rating 1-5  |
++---------------+--------------+-------------+------------------+--------------+
+|  0 seconds    |      1       |      1      |       1          |      1       |
++---------------+--------------+-------------+------------------+--------------+
+|  30 seconds   |              |             |                  |              |
++---------------+--------------+-------------+------------------+--------------+
+|  1 minute     |              |             |                  |              |
++---------------+--------------+-------------+------------------+--------------+
+|  1.5 minutes  |              |             |                  |              |
++---------------+--------------+-------------+------------------+--------------+
+|  2 minutes    |              |             |                  |              |
++---------------+--------------+-------------+------------------+--------------+
+|  2.5 minutes  |              |             |                  |              |
++---------------+--------------+-------------+------------------+--------------+
+|  3 minutes    |              |             |                  |              |
++---------------+--------------+-------------+------------------+--------------+
+
+
+________________________________________________________________________________
+
+STEP 4 -- LINE GRAPH
+
+Draw a line graph showing all 4 materials on the same axes. Use a different
+colour for each material. Add a KEY/LEGEND.
+
+WARMTH
+RATING
+  5  |                                               KEY:
+     |                                               Metal spoon   _________
+  4  |                                               Plastic spoon _________
+     |                                               Wood          _________
+  3  |                                               Glass         _________
+     |
+  2  |
+     |
+  1  |
+     |
+  0  +------+------+------+------+------+------+------
+      0     30s   1min  1.5m   2min  2.5m   3min
+
+              TIME
+
+Graph title: ________________________________________________________________
+
+
+________________________________________________________________________________
+
+STEP 5 -- RESULTS RANKING
+
+Now rank the materials based on your ACTUAL results:
+
+    1 (conducted heat fastest): _________________________
+    2:                          _________________________
+    3:                          _________________________
+    4 (conducted heat slowest): _________________________
+
+Did the results match your predictions?  YES  /  NO  /  PARTLY  (circle one)
+
+What surprised you? ___________________________________________________________
+
+
+________________________________________________________________________________
+
+STEP 6 -- SCIENTIFIC EXPLANATION
+
+Complete this explanation using your results.
+
+  __________________________ conducted heat the fastest. This means it is a
+  good __________________________ (conductor / insulator).
+
+  __________________________ conducted heat the slowest. This makes it a
+  good __________________________ (conductor / insulator).
+
+  This happened because conductors have particles that ___________________________
+  _______________________________________________________________________________
+
+  Real-world connection: This is why ____________________________________________
+  is made of _________________________ while ______________________ is made of
+  _________________________ in everyday life.
+
+  Example: _____________________________________________________________________
+  _______________________________________________________________________________
+
+
+================================================================================
+            Grade 3  |  How the World Works  |  Forces at Play
+================================================================================

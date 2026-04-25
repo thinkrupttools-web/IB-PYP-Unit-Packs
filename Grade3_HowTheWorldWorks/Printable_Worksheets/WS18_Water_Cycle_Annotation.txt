@@ -1,0 +1,131 @@
+================================================================================
+                      FORCES AT PLAY: HOW ENERGY AND MATTER SHAPE OUR WORLD
+                              IB PYP Unit Pack  |  Grade 3
+================================================================================
+
+WORKSHEET 18:  THE WATER CYCLE
+                 Energy in a Natural System
+________________________________________________________________________________
+
+Name: ________________________________    Date: _______________    Class: ______
+
+
+LEARNING GOAL
+I can label the stages of the water cycle, identify the energy involved
+at each stage, and explain how the water cycle connects to our unit's
+central idea.
+
+
+________________________________________________________________________________
+
+PART A -- WATER CYCLE DIAGRAM
+
+Label the diagram below using the VOCABULARY BOX.
+Add ARROWS to show the direction water moves at each stage.
+For each arrow, write the form of energy that is driving that stage.
+
+  VOCABULARY BOX:
+  evaporation  /  condensation  /  precipitation  /  collection  /
+  surface runoff  /  groundwater flow  /  solar energy  /  heat energy  /
+  kinetic energy  /  potential energy
+
+
+  THE WATER CYCLE
+
+                                  [  C L O U D S  ]
+                                 /                  \
+                                / (3)________________\ (4)
+                               /   condensation       \
+                              /                        \
+                             /                          V
+         SUN             (2)/                      RAIN / SNOW
+          |               /                        /
+          V              /                        / (5)
+         (1)            /            ____________/ surface runoff
+          |            /            |
+          V           /             V
+     OCEAN / LAKE  --+-------->  RIVER
+              (6) collection
+
+  Diagram Labels:
+
+    (1) The sun provides: _________________________ energy
+    (2) Water _________________________ from the ocean surface
+    (3) Water vapour rises and _________________________
+    (4) Water falls as _________________________ (precipitation)
+    (5) Water flows as _________________________ runoff
+    (6) Water collects in oceans, lakes, and _________________________ water
+
+
+________________________________________________________________________________
+
+PART B -- ENERGY AT EACH STAGE
+
+Complete the table to show what is happening with energy at each stage.
+
++------------------+-------------------------------+------------------------------+
+|  STAGE           |  ENERGY FORM INVOLVED         |  WHAT HAPPENS TO MATTER      |
++------------------+-------------------------------+------------------------------+
+|  Evaporation     |                               |  Liquid water changes to     |
+|                  |                               |  ________________________    |
++------------------+-------------------------------+------------------------------+
+|  Rising water    |                               |  Water vapour rises and      |
+|  vapour          |                               |  gains ________________      |
++------------------+-------------------------------+------------------------------+
+|  Condensation    |                               |  Water vapour changes to     |
+|                  |                               |  ________________________    |
++------------------+-------------------------------+------------------------------+
+|  Precipitation   |                               |  Water drops fall due to     |
+|  (rain/snow)     |                               |  ________________________    |
++------------------+-------------------------------+------------------------------+
+|  Runoff          |                               |  Water flows downhill;       |
+|                  |                               |  has _____________ energy    |
++------------------+-------------------------------+------------------------------+
+
+
+________________________________________________________________________________
+
+PART C -- CAUSE AND EFFECT IN THE WATER CYCLE
+
+The water cycle is one giant cause-and-effect chain powered by the sun.
+Show the chain by completing the sentence below.
+
+  The sun provides _____________________________ energy, which causes water
+  to _________________________ from the ocean. The water vapour rises and
+  _________________________, forming clouds. When the clouds hold too much
+  water, _________________________ falls. This water flows back to the ocean
+  as _________________________, completing the cycle.
+
+  THE ORIGINAL ENERGY SOURCE that drives the ENTIRE water cycle is:
+  _______________________________________________________________________________
+
+
+________________________________________________________________________________
+
+PART D -- CONNECTION TO THE CENTRAL IDEA
+
+Our central idea: "Energy moves through matter in different forms, causing
+changes that shape the natural and designed world."
+
+How does the water cycle demonstrate this central idea? Write 3 sentences.
+
+_______________________________________________________________________________
+_______________________________________________________________________________
+_______________________________________________________________________________
+
+
+________________________________________________________________________________
+
+PART E -- THINKING FURTHER  (Extension)
+
+In which countries or climates do you think evaporation happens the fastest?
+Why would this be? What would this mean for people living there?
+
+_______________________________________________________________________________
+_______________________________________________________________________________
+_______________________________________________________________________________
+
+
+================================================================================
+            Grade 3  |  How the World Works  |  Forces at Play
+================================================================================
