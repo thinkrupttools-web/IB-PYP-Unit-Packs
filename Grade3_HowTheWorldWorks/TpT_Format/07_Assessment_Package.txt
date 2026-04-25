@@ -1,0 +1,639 @@
+================================================================================
+    SECTION 7:  COMPLETE ASSESSMENT PACKAGE
+================================================================================
+
+
+ASSESSMENT PHILOSOPHY
+
+In the IB PYP, assessment is an integral part of learning -- not something
+that happens after learning is over. This package includes assessments
+woven throughout the unit, serving diagnostic, formative, and summative
+purposes.
+
+The focus throughout is on conceptual understanding, ATL skill development,
+and authentic demonstration of learning -- not recall of isolated facts.
+
+This section contains:
+    Part A  --  Pre-Assessment Task (with teacher scoring guide)
+    Part B  --  6 Formative Assessments
+    Part C  --  Summative Performance Task
+    Part D  --  Single-Point Rubric
+    Part E  --  ATL Self-Assessment Checklist
+    Part F  --  3 Reflection Templates
+
+
+________________________________________________________________________________
+PART A:  PRE-ASSESSMENT TASK
+________________________________________________________________________________
+
+Title:    What Do You Know About Energy?
+Purpose:  Diagnose prior knowledge and identify misconceptions before
+          any teaching begins.
+When:     Day 1-2 of Week 1
+Time:     25-30 minutes
+Format:   Individual written and drawn task
+
+
+PRE-ASSESSMENT -- STUDENT PAGE
+_______________________________________________
+
+Name: _______________________   Date: _____________
+
+These questions are NOT a test. There are no right or wrong answers.
+Your answers help your teacher plan the best possible learning for you.
+Please answer as honestly and fully as you can.
+
+
+PART A -- What do you know?
+
+1.  In the box below, draw and label everything you think of when you
+    hear the word "ENERGY."
+
+    [ Large Drawing Box ]
+
+
+2.  Write the names of as many FORMS of energy as you can:
+
+    _______________________________________________
+
+
+3.  Explain in your own words: What is energy?
+
+    _______________________________________________
+
+
+4.  Fill in the blank: Energy can cause _______________ to happen.
+
+
+PART B -- Make a Connection
+
+5.  Look at these two pictures:
+        Picture 1: An ice cube (solid)
+        Picture 2: Steam rising from a pot (gas)
+
+    What do you think happened between Picture 1 and Picture 2?
+    _______________________________________________
+
+    What do you think CAUSED the change?
+    _______________________________________________
+
+
+PART C -- Your Questions
+
+6.  Write 3 questions you have about energy:
+
+    1. _______________________________________________
+    2. _______________________________________________
+    3. _______________________________________________
+
+
+TEACHER SCORING GUIDE
+
+Use this guide to analyse student responses and plan differentiation.
+
+    Area              Strong Prior Knowledge     Some Prior Knowledge       Limited Prior Knowledge
+    ------------------------------------------------------------------------------------------------
+    Forms of energy   Names 5+ forms accurately  Names 2-4 forms, some      Names 0-1 forms or uses
+                                                 confusion                  everyday language only
+
+    Definition        Includes "ability to       Describes energy as        Cannot define, or says
+                      cause change" or           "power" or "something      "it's like electricity"
+                      "ability to do work"       you need"
+
+    Cause and effect  Identifies heat or energy  Knows something caused      Thinks the pictures
+                      as the cause of change     the change, not sure what  are unrelated
+
+    Vocabulary        Uses scientific terms       Mix of scientific and       Only everyday language
+                      correctly and naturally     everyday language
+
+How to use this data:
+    -- Identify students for support grouping in Weeks 2-3.
+    -- Plan vocabulary instruction for Week 1 based on Word Splash results.
+    -- Select 3-5 genuine student questions to add to the Inquiry Wall
+       and address explicitly during the unit.
+
+
+________________________________________________________________________________
+PART B:  6 FORMATIVE ASSESSMENTS
+________________________________________________________________________________
+
+----------------------------------------------
+FORMATIVE ASSESSMENT 1:  Vocabulary Check-In
+----------------------------------------------
+
+Week:     1
+Type:     Low-stakes vocabulary snapshot
+Format:   Word sort and sentence writing
+Time:     10 minutes
+
+Instructions for Students:
+Sort the following 12 words into 3 groups:
+
+    Words I can define AND use correctly  --  write in green
+    Words I have heard but am unsure of   --  write in yellow
+    Words I have never seen before        --  write in red
+
+    WORDS:  energy, conductor, insulator, kinetic, potential, transfer,
+            matter, state, particle, vibration, renewable, circuit
+
+Then:
+    -- Choose one GREEN word and write a sentence using it correctly.
+    -- Choose one YELLOW word and write your best guess at a definition.
+
+Teacher Use:
+Quick visual audit of vocabulary gaps. Collect and review before Week 2
+to plan targeted vocabulary instruction.
+
+
+----------------------------------------------
+FORMATIVE ASSESSMENT 2:  Marble Ramp Exit Ticket
+----------------------------------------------
+
+Week:     2
+Type:     Science reasoning check
+Format:   Exit ticket (half-page)
+Time:     5-7 minutes
+
+Student Prompts:
+
+1.  Complete this sentence using your investigation results:
+    "When the ramp height increases, the marble travels _______ because
+    _______."
+
+2.  Which has MORE stored energy? Circle one:
+    A marble at the top of a 25 cm ramp  /  A marble at the top of a 10 cm ramp
+
+3.  What type of energy does the marble have AT THE TOP of the ramp?
+    _____________
+    What type does it have WHILE ROLLING? _____________
+
+Teacher Scoring Guide:
+    Full understanding:   All 3 correct with evidence-based reasoning.
+    Partial:              Q1 correct, Q2 or Q3 shows some confusion.
+    Needs support:        Confuses potential and kinetic energy or cannot
+                          explain results using evidence.
+
+
+----------------------------------------------
+FORMATIVE ASSESSMENT 3:  Heat Transfer Observation Check
+----------------------------------------------
+
+Week:     3
+Type:     Process skills and conceptual reasoning
+Format:   Written explanation
+Time:     10 minutes at end of investigation
+
+Student Prompts:
+
+1.  Which material conducted heat the fastest in our investigation?
+    _____________
+
+2.  Explain WHY this material conducts heat well. Use the words
+    "particles" and "energy" in your explanation.
+    _______________________________________________
+
+3.  Give ONE real-world example where knowing about heat conductors
+    and insulators is important.
+    _______________________________________________
+
+4.  Rate your understanding today (circle):
+    I completely understand heat transfer.
+    I understand most of it but still have some questions.
+    I am still confused and need more help.
+
+Teacher Use:
+Collect the self-ratings to identify students for small-group re-teaching.
+
+
+----------------------------------------------
+FORMATIVE ASSESSMENT 4:  Physical vs Chemical Change Quiz
+----------------------------------------------
+
+Week:     4
+Type:     Conceptual understanding check
+Format:   Scenario classification with written evidence
+Time:     15 minutes
+
+Student Instructions:
+Circle P (physical change) or C (chemical change). Write one piece
+of evidence that helped you decide.
+
+    Scenario                          P or C?   Evidence
+    ---------------------------------------------------------------
+    Chocolate melts in your hand      P / C     _______________
+    A firework explodes               P / C     _______________
+    You bend a metal wire             P / C     _______________
+    Bread turns golden in a toaster   P / C     _______________
+    Scissors cut paper                P / C     _______________
+    Juice ferments into vinegar       P / C     _______________
+    Wax melts when a candle burns     P / C     _______________
+    An iron gate turns orange         P / C     _______________
+
+Bonus: For one chemical change above, write what energy caused it.
+
+Answer Key: 1-P, 2-C, 3-P, 4-C, 5-P, 6-C, 7-P, 8-C
+
+Teacher Note: Students scoring below 5/8 should revisit the five clues
+for identifying chemical change before the summative task.
+
+
+----------------------------------------------
+FORMATIVE ASSESSMENT 5:  Energy Source Discussion Observation
+----------------------------------------------
+
+Week:     5
+Type:     Discussion-based assessment (oral and observed)
+Format:   Structured group discussion with teacher checklist
+Time:     20 minutes
+
+Procedure:
+    1. Students sit in groups of 4.
+    2. Teacher poses: "Which energy source would you choose for our city,
+       and why? You must use evidence from your research."
+    3. Each student must contribute at least one idea.
+    4. Groups record their recommendation on a sticky note.
+    5. Teacher uses the observation checklist below.
+
+Teacher Observation Checklist:
+
+    Student Name   Uses evidence   Uses vocab   Listens   Builds on   Changes
+                                   correctly    to others  ideas       position?
+    ---------------------------------------------------------------------------
+    ___________    Yes / No        Yes / No     Yes / No  Yes / No    Yes / No
+    ___________    Yes / No        Yes / No     Yes / No  Yes / No    Yes / No
+    ___________    Yes / No        Yes / No     Yes / No  Yes / No    Yes / No
+    ___________    Yes / No        Yes / No     Yes / No  Yes / No    Yes / No
+
+
+----------------------------------------------
+FORMATIVE ASSESSMENT 6:  Design Challenge Reflection
+----------------------------------------------
+
+Week:     6
+Type:     Self-assessment and process documentation
+Format:   Structured written reflection
+Time:     15 minutes
+
+Student Reflection Prompts:
+
+MY DESIGN:
+    My device uses _______ energy to do the work of _______.
+    The energy transfer pathway in my device is:
+    _______ becomes _______ which does _______.
+
+MY PROCESS:
+    The most difficult part of the design challenge was _______.
+    I solved this problem by _______.
+    If I built this again, I would change _______ because _______.
+
+MY THINKING:
+    My design connects to the central idea because _______.
+    The ATL skill I used most was (circle one):
+    Thinking  /  Communicating  /  Research  /  Social  /  Self-Management
+
+
+________________________________________________________________________________
+PART C:  SUMMATIVE ASSESSMENT
+________________________________________________________________________________
+
+AUTHENTIC PERFORMANCE TASK: THE ENERGY EXPERT REPORT
+_______________________________________________
+
+Title:    Forces at Play: My Expert Report on Energy
+Purpose:  Demonstrate understanding of all three lines of inquiry through
+          a student-chosen authentic format.
+When:     Week 8
+Time:     3-4 sessions including preparation
+
+
+TASK DESCRIPTION
+
+You have spent the past 8 weeks becoming an Energy Expert. Now it is
+time to show what you know.
+
+Your challenge:
+Create an Expert Report that answers ALL THREE of our lines of inquiry.
+
+    Line of Inquiry 1:  What forms does energy take, and how does
+                        matter carry it?
+
+    Line of Inquiry 2:  How does energy transfer cause observable
+                        changes in matter?
+
+    Line of Inquiry 3:  How do humans harness, use, and manage energy
+                        responsibly?
+
+
+FORMAT CHOICE
+
+Students choose ONE of the following:
+
+    OPTION A:  Science Booklet
+    A 6-page illustrated booklet with one section per line of inquiry,
+    an introduction, a conclusion, and an "About the Author/Scientist" page.
+
+    OPTION B:  Multimedia Presentation
+    A 10-12 slide digital presentation with images, diagrams, and text.
+    Student presents to an audience using a prepared script.
+
+    OPTION C:  Museum Exhibition
+    Three display panels (one per line of inquiry) plus a visitor guide
+    brochure. Displayed in a mini-museum for another class to visit.
+
+    OPTION D:  Video or Audio Report
+    A 4-6 minute recorded documentary or podcast. Includes a written
+    script outline and a completed reflection sheet.
+
+
+REQUIRED ELEMENTS IN ALL FORMATS
+
+Regardless of format chosen, the student's work must include:
+
+    1.  At least 4 forms of energy -- with definitions and real-world
+        examples for each
+
+    2.  A clear explanation of energy transfer -- including at least
+        one labelled diagram
+
+    3.  Cause and effect -- how energy transfer causes changes in matter,
+        with at least one example from an investigation
+
+    4.  Human energy use -- a comparison of at least 2 energy sources
+        (one renewable and one non-renewable)
+
+    5.  Responsibility -- a personal statement:
+        "I believe humans should manage energy by _______ because _______."
+
+    6.  Connection to the central idea -- in the student's own words,
+        how their learning connects to:
+        "Energy moves through matter in different forms, causing changes
+        that shape the natural and designed world."
+
+    7.  Scientific vocabulary -- at least 10 unit vocabulary words
+        used correctly in context
+
+
+________________________________________________________________________________
+PART D:  SINGLE-POINT RUBRIC
+________________________________________________________________________________
+
+HOW TO USE A SINGLE-POINT RUBRIC
+
+The middle column describes the standard of proficiency. The left column
+is used to record areas that need further development. The right column
+records evidence that the student has exceeded the standard.
+
+This format encourages students to aim for the standard described in the
+centre, rather than aiming only for the minimum acceptable.
+
+
+SINGLE-POINT RUBRIC: THE ENERGY EXPERT REPORT
+
+    Areas for Further          PROFICIENCY STANDARD             Evidence of
+    Development                                                  Exceeding Standard
+    ---------------------------------------------------------------------------------
+
+                           UNDERSTANDING OF ENERGY FORMS
+                           Student accurately identifies and
+                           describes at least 4 forms of energy
+                           with correct definitions and relevant
+                           real-world examples.
+
+    ___________________    ________________________________    ___________________
+
+
+                           ENERGY TRANSFER EXPLANATION
+                           Student clearly explains how energy
+                           transfers from one object or place
+                           to another, supported by at least one
+                           correctly labelled diagram.
+
+    ___________________    ________________________________    ___________________
+
+
+                           CAUSE AND EFFECT
+                           Student explains how at least one
+                           specific energy transfer causes an
+                           observable change in matter, with
+                           evidence from an investigation.
+
+    ___________________    ________________________________    ___________________
+
+
+                           HUMAN ENERGY USE
+                           Student compares a renewable and
+                           non-renewable energy source, describing
+                           how each works and giving at least one
+                           advantage and one challenge for each.
+
+    ___________________    ________________________________    ___________________
+
+
+                           RESPONSIBILITY STATEMENT
+                           Student articulates a thoughtful
+                           personal position on responsible energy
+                           use, supported by at least one piece
+                           of evidence.
+
+    ___________________    ________________________________    ___________________
+
+
+                           CONNECTION TO CENTRAL IDEA
+                           Student clearly and accurately explains
+                           how their learning connects to the
+                           central idea using appropriate vocabulary.
+
+    ___________________    ________________________________    ___________________
+
+
+                           SCIENTIFIC VOCABULARY
+                           Student correctly uses at least 10 unit
+                           vocabulary words in context throughout
+                           the work.
+
+    ___________________    ________________________________    ___________________
+
+
+                           PRESENTATION QUALITY
+                           The work is clearly organised, easy to
+                           follow, and communicates ideas effectively
+                           to the intended audience.
+
+    ___________________    ________________________________    ___________________
+
+
+________________________________________________________________________________
+PART E:  ATL SELF-ASSESSMENT CHECKLIST
+________________________________________________________________________________
+
+Title:    How Did I Grow as a Learner This Unit?
+When:     End of Week 7 (and revisit at end of Week 8)
+
+
+ATL SELF-ASSESSMENT CHECKLIST: ENERGY UNIT
+_______________________________________________
+
+Name: _______________________   Date: _____________
+
+Instructions:
+For each skill, tick the column that best describes you, then write one
+piece of evidence from this unit.
+
+    Consistent = I did this in most lessons.
+    Sometimes  = I did this in some lessons.
+    Working on = I need to develop this skill further.
+
+
+THINKING SKILLS
+
+    Skill                                      Consistent  Sometimes  Working On   My Evidence
+    --------------------------------------------------------------------------------------------
+    I asked "why?" not just "what?" questions  _________   _________  __________   ___________
+    I changed my thinking when I got new
+     evidence                                  _________   _________  __________   ___________
+    I made connections between different ideas _________   _________  __________   ___________
+    I used Claim-Evidence-Reasoning in my
+     writing                                   _________   _________  __________   ___________
+    I thought of creative solutions during
+     the design challenge                      _________   _________  __________   ___________
+
+
+RESEARCH SKILLS
+
+    Skill                                      Consistent  Sometimes  Working On   My Evidence
+    --------------------------------------------------------------------------------------------
+    I collected data carefully and accurately  _________   _________  __________   ___________
+    I used more than one source to check
+     information                              _________   _________  __________   ___________
+    I organised my notes clearly               _________   _________  __________   ___________
+    I identified reliable sources              _________   _________  __________   ___________
+
+
+COMMUNICATION SKILLS
+
+    Skill                                      Consistent  Sometimes  Working On   My Evidence
+    --------------------------------------------------------------------------------------------
+    I used scientific vocabulary correctly     _________   _________  __________   ___________
+    I explained my ideas clearly in writing    _________   _________  __________   ___________
+    I listened carefully to others' ideas      _________   _________  __________   ___________
+    I shared my ideas confidently              _________   _________  __________   ___________
+
+
+SOCIAL SKILLS
+
+    Skill                                      Consistent  Sometimes  Working On   My Evidence
+    --------------------------------------------------------------------------------------------
+    I worked cooperatively in group work       _________   _________  __________   ___________
+    I respected different opinions             _________   _________  __________   ___________
+    I took turns and shared materials fairly   _________   _________  __________   ___________
+
+
+SELF-MANAGEMENT SKILLS
+
+    Skill                                      Consistent  Sometimes  Working On   My Evidence
+    --------------------------------------------------------------------------------------------
+    I stayed focused during investigations     _________   _________  __________   ___________
+    I managed my time and completed tasks      _________   _________  __________   ___________
+    I organised my science journal             _________   _________  __________   ___________
+    I persisted when things were difficult     _________   _________  __________   ___________
+
+
+MY OVERALL REFLECTION
+
+The skill I am MOST proud of developing this unit:
+_______________________________________________
+Because: _______________________________________________
+
+The skill I most want to improve in my next unit:
+_______________________________________________
+My plan for this is: _______________________________________________
+
+
+________________________________________________________________________________
+PART F:  3 REFLECTION TEMPLATES
+________________________________________________________________________________
+
+----------------------------------------------
+REFLECTION TEMPLATE 1:  End-of-Lesson (Quick)
+----------------------------------------------
+
+    Date: _______   Lesson: _______
+
+    The most important thing I learned today:
+    _______________________________________________
+
+    Something I am still unsure about:
+    _______________________________________________
+
+    A connection I made today:
+    _______________________________________________
+
+    My effort rating today (circle):  1   2   3   4   5
+
+
+----------------------------------------------
+REFLECTION TEMPLATE 2:  End-of-Week Deep Reflection
+----------------------------------------------
+
+Week: _______
+
+1.  The most significant thing I learned this week was _______ because _______.
+
+2.  An investigation I conducted was _______. I found out that _______.
+
+3.  My thinking changed when _______ happened. Before, I thought _______. Now
+    I think _______.
+
+4.  A skill I practised well this week was _______ (example: _______).
+
+5.  A skill I need to keep working on is _______. My goal for next week is _______.
+
+6.  One question I am still wondering about is _______.
+
+
+----------------------------------------------
+REFLECTION TEMPLATE 3:  Culminating Unit Reflection
+----------------------------------------------
+
+Unit: Forces at Play -- How Energy and Matter Shape Our World
+
+PART A: UNDERSTANDING
+
+1.  In my own words, our central idea means:
+    _______________________________________________
+
+2.  The three most important things I understand about energy that I did NOT
+    know at the start:
+        -- _______________________________________________
+        -- _______________________________________________
+        -- _______________________________________________
+
+3.  The investigation that taught me the most was _______ because _______.
+
+PART B: THINKING AND LEARNING
+
+4.  The thinking skill I used most this unit was _______ (example: _______).
+
+5.  The moment my thinking changed most was when _______.
+
+PART C: ACTION AND RESPONSIBILITY
+
+6.  Because of what I learned about energy, I will _______ differently.
+
+7.  One thing I want to learn more about is _______.
+
+PART D: LOOKING FORWARD
+
+8.  If I could ask a scientist one question about energy, I would ask:
+    _______________________________________________?
+
+9.  How does what I learned about energy connect to something happening
+    in the world right now?
+    _______________________________________________
+
+10. Complete this sentence: "Energy matters because _______."
+
+
+================================================================================
+    END OF SECTION 7
+================================================================================
