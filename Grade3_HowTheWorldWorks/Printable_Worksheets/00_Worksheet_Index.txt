@@ -1,0 +1,251 @@
+================================================================================
+                      FORCES AT PLAY: HOW ENERGY AND MATTER SHAPE OUR WORLD
+                              IB PYP Unit Pack  |  Grade 3
+================================================================================
+
+PRINTABLE WORKSHEETS -- COMPLETE INDEX
+40 Classroom-Ready Student Pages
+________________________________________________________________________________
+
+
+HOW TO USE THIS INDEX
+
+All 40 worksheets are formatted as print-ready plain-text files.
+To print: open each .txt file, set font to Courier New or similar
+monospace font at 10-12pt, print to A4 or Letter size.
+
+Each worksheet includes:
+  - A professional header (unit name, grade, pack title)
+  - Name, date, and class fields
+  - A clear learning goal
+  - Structured student response spaces (lines, boxes, tables)
+  - A professional footer
+
+________________________________________________________________________________
+
+WORKSHEETS BY NUMBER
+
+  WS01  -- What Is Energy? Vocabulary Introduction
+           Type: Vocabulary / Written
+           Week: 1-2
+           File: WS01_Vocabulary_Introduction.txt
+
+  WS02  -- Forms of Energy Sorting Activity
+           Type: Cut-and-sort classification task
+           Week: 2
+           File: WS02_Forms_of_Energy_Sorting.txt
+
+  WS03  -- Conductor or Insulator?
+           Type: Classification and explanation
+           Week: 3
+           File: WS03_Conductor_or_Insulator.txt
+
+  WS04  -- Change Detectives: Physical vs. Chemical Changes
+           Type: Classification with evidence
+           Week: 4
+           File: WS04_Physical_vs_Chemical_Changes.txt
+
+  WS05  -- States of Matter: Energy and Change
+           Type: Drawing, labelling, vocabulary, writing
+           Week: 4
+           File: WS05_States_of_Matter.txt
+
+  WS06  -- Where Does Our Energy Come From? (Renewable vs. Non-Renewable)
+           Type: Research comparison and advisory report
+           Week: 5
+           File: WS06_Renewable_vs_Nonrenewable.txt
+
+  WS07  -- My Morning Energy Audit
+           Type: Data collection, graphing, reflection
+           Week: 5
+           File: WS07_Energy_Audit.txt
+
+  WS08  -- Energy Cause and Effect Chains
+           Type: Analytical chain completion
+           Week: 4-5
+           File: WS08_Cause_and_Effect_Chains.txt
+
+  WS09  -- My Experiment Planner: The Energy Scientist
+           Type: Full investigation planning sheet
+           Week: Any investigation week
+           File: WS09_Experiment_Planner.txt
+
+  WS10  -- Reading Like a Scientist: Nonfiction Response
+           Type: Annotation and comprehension
+           Week: 4
+           File: WS10_Reading_Response.txt
+
+  WS11  -- The Mystery Energy Box: Observation Task
+           Type: Structured observation
+           Week: 1
+           File: WS11_Mystery_Box_Observation.txt
+
+  WS12  -- The Marble Ramp Investigation
+           Type: Full investigation (data table, graph, conclusion)
+           Week: 2
+           File: WS12_Marble_Ramp_Investigation.txt
+
+  WS13  -- The String Telephone Investigation: Fair Testing
+           Type: Scientific investigation with variables
+           Week: 3
+           File: WS13_String_Telephone_Fair_Test.txt
+
+  WS14  -- Heat Transfer Investigation
+           Type: Scientific investigation with data table and line graph
+           Week: 3
+           File: WS14_Heat_Transfer_Experiment.txt
+
+  WS15  -- The Shadow Investigation: Light and Straight Lines
+           Type: Scientific investigation with diagrams
+           Week: 3
+           File: WS15_Shadow_Investigation.txt
+
+  WS16  -- Energy Source Research Report
+           Type: Independent research
+           Week: 5
+           File: WS16_Energy_Source_Research.txt
+
+  WS17  -- Design Challenge Planner: Build an Energy Device
+           Type: Engineering design, stages 1-7
+           Week: 6
+           File: WS17_Design_Challenge_Planner.txt
+
+  WS18  -- The Water Cycle: Energy in a Natural System
+           Type: Annotation, cause-effect, connection
+           Week: 4-5
+           File: WS18_Water_Cycle_Annotation.txt
+
+  WS19  -- Energy in My Community: Field Research Task
+           Type: Real-world inquiry and report
+           Week: 5
+           File: WS19_Community_Energy_Research.txt
+
+  WS20  -- My Personal Energy Action Plan
+           Type: Reflective / Action-oriented
+           Week: 7-8
+           File: WS20_Personal_Energy_Action_Plan.txt
+
+  WS21  -- KWL+ Chart
+           Type: Graphic organizer (reusable)
+           Week: 1, 7
+           File: WS21_28_Graphic_Organizers.txt
+
+  WS22  -- Forms of Energy Concept Map
+           Type: Graphic organizer (reusable)
+           Week: 2
+           File: WS21_28_Graphic_Organizers.txt
+
+  WS23  -- Cause and Effect Organizer: Energy Changes
+           Type: Graphic organizer (reusable)
+           Week: 4
+           File: WS21_28_Graphic_Organizers.txt
+
+  WS24  -- T-Chart: Renewable vs. Non-Renewable Energy
+           Type: Graphic organizer (reusable)
+           Week: 5
+           File: WS21_28_Graphic_Organizers.txt
+
+  WS25  -- Venn Diagram: Physical vs. Chemical Changes
+           Type: Graphic organizer (reusable)
+           Week: 4
+           File: WS21_28_Graphic_Organizers.txt
+
+  WS26  -- 4-Square Vocabulary Builder
+           Type: Vocabulary organizer (reusable -- print multiple copies)
+           Week: Any
+           File: WS21_28_Graphic_Organizers.txt
+
+  WS27  -- PMI Chart: Plus, Minus, Interesting
+           Type: Thinking organizer (reusable)
+           Week: 5, 7
+           File: WS21_28_Graphic_Organizers.txt
+
+  WS28  -- Five Whys: Deep Thinking Organizer
+           Type: Thinking organizer (reusable)
+           Week: Any
+           File: WS21_28_Graphic_Organizers.txt
+
+  WS29  -- Forms of Energy Flipbook Planning Page
+           Type: Creative planning and making
+           Week: 2
+           File: WS29_40_Creative_Activities.txt
+
+  WS30  -- Energy Advertisement Planner: Persuasive Poster
+           Type: Persuasive design planning
+           Week: 5
+           File: WS29_40_Creative_Activities.txt
+
+  WS31  -- Energy Story: Story Map and Planner
+           Type: Creative writing with science
+           Week: 5-6
+           File: WS29_40_Creative_Activities.txt
+
+  WS32  -- Energy Comic Strip Planner
+           Type: Visual literacy and science
+           Week: Any
+           File: WS29_40_Creative_Activities.txt
+
+  WS33  -- States of Matter Sculpture: Planning and Reflection
+           Type: Hands-on and written
+           Week: 4
+           File: WS29_40_Creative_Activities.txt
+
+  WS34  -- Energy Transfer Diagram: Original Drawing
+           Type: Creative scientific drawing
+           Week: 3-4
+           File: WS29_40_Creative_Activities.txt
+
+  WS35  -- Energy Maths Problems
+           Type: Cross-curricular (maths + science)
+           Week: 5-6
+           File: WS29_40_Creative_Activities.txt
+
+  WS36  -- STEM Challenge Card: Build a String Telephone
+           Type: STEM / Hands-On
+           Week: 3
+           File: WS29_40_Creative_Activities.txt
+
+  WS37  -- Renewable Energy Infographic Planner
+           Type: Creative research and design
+           Week: 5
+           File: WS29_40_Creative_Activities.txt
+
+  WS38  -- Weekly Reflection Journal
+           Type: Metacognitive (print multiple copies for each week)
+           Week: Every week
+           File: WS29_40_Creative_Activities.txt
+
+  WS39  -- Science Journal: Daily Entry
+           Type: Ongoing record (print multiple copies)
+           Week: Every session
+           File: WS29_40_Creative_Activities.txt
+
+  WS40  -- Letter to a Future Grade 3 Scientist
+           Type: Culminating reflection / writing
+           Week: 8
+           File: WS29_40_Creative_Activities.txt
+
+________________________________________________________________________________
+
+SUGGESTED PRINTING ORDER BY WEEK
+
+  WEEK 1:   WS11 (Mystery Box), WS21 (KWL+), WS26 (Vocabulary Builder x8)
+  WEEK 2:   WS01 (Vocabulary), WS02 (Sorting), WS12 (Marble Ramp), WS29 (Flipbook)
+  WEEK 3:   WS03 (Conductor), WS13 (String Telephone), WS14 (Heat Transfer),
+            WS15 (Shadow), WS36 (STEM Challenge)
+  WEEK 4:   WS04 (Physical/Chemical), WS05 (States of Matter), WS08 (Chains),
+            WS10 (Reading), WS18 (Water Cycle), WS23 (Cause-Effect), WS25 (Venn),
+            WS33 (Sculpture), WS34 (Transfer Diagram)
+  WEEK 5:   WS06 (Renewable), WS07 (Energy Audit), WS16 (Source Research),
+            WS19 (Community), WS24 (T-Chart), WS30 (Ad Planner), WS35 (Maths),
+            WS37 (Infographic)
+  WEEK 6:   WS09 (Experiment Planner), WS17 (Design Challenge), WS31 (Story),
+            WS32 (Comic Strip)
+  WEEK 7:   WS27 (PMI), WS28 (Five Whys), WS38 (Weekly Reflection)
+  WEEK 8:   WS20 (Action Plan), WS40 (Letter to Future Student)
+  ONGOING:  WS26 (Vocabulary Builder), WS38 (Weekly Reflection),
+            WS39 (Daily Journal) -- print as needed each week
+
+================================================================================
+            Grade 3  |  How the World Works  |  Forces at Play
+================================================================================
